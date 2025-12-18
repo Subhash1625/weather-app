@@ -1,0 +1,56 @@
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Arial', sans-serif; 
+            background: linear-gradient(135deg, #74b9ff, #0984e3); 
+            min-height: 100vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+        }
+        .container { 
+            background: rgba(255,255,255,0.95); 
+            padding: 2rem; 
+            border-radius: 20px; 
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1); 
+            width: 90%; 
+            max-width: 500px; 
+            text-align: center; 
+        }
+        h1 { color: #2d3436; margin-bottom: 2rem; }
+        .search-box { 
+            display: flex; 
+            gap: 10px; 
+            margin-bottom: 2rem; 
+        }
+        input[type="text"] { 
+            flex: 1; 
+            padding: 15px; 
+            border: none; 
+            border-radius: 50px; 
+            font-size: 16px; 
+            outline: none; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+        }
+        button { 
+            padding: 15px 25px; 
+            background: #00b894; 
+            color: white; 
+            border: none; 
+            border-radius: 50px; 
+            cursor: pointer; 
+            font-size: 16px; 
+            transition: background 0.3s; 
+        }
+        button:hover { background: #00a085; }
+        .weather-info { display: none; }
+        .city { font-size: 2.5rem; font-weight: bold; color: #2d3436; margin-bottom: 10px; }
+        .temp { font-size: 4rem; font-weight: bold; color: #00b894; margin-bottom: 10px; }
+        .description { font-size: 1.2rem; color: #636e72; margin-bottom: 20px; text-transform: capitalize; }
+        .details { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px; }
+        .detail { background: #f8f9fa; padding: 15px; border-radius: 10px; min-width: 100px; }
+        .detail-label { color: #636e72; font-size: 0.9rem; }
+        .detail-value { font-size: 1.5rem; font-weight: bold; color: #2d3436; }
+        .error { color: #e17055; margin-top: 1rem; }
+        @media (max-width: 600px) { .temp { font-size: 3rem; } .search-box { flex-direction: column; } }
+  
